@@ -61,5 +61,26 @@ This project helped analyse Indian airline flight data for 2024–2025 using Pyt
 
 The analysis provided insights into airline listings, ticket prices, flight duration, stops, travel classes and monthly trends. Overall, this project improved my practical understanding of data analysis and business insights.
 
+## Project Visualizations
+
+### 1. Number of Flights by Airline
+![Flights by Airline](visualizations/chart1.png)
+
+### 2. Average Ticket Price by Airline
+![Average Ticket Price](visualizations/chart2.png)
+
+### 3. Monthly Flight Distribution
+![Monthly Flight Distribution](visualizations/chart3.png)
+
+### 4. Flight Distribution by Stops
+![Flight Distribution by Stops](visualizations/chart4.png)
+
+### 5. Number of Flights by Class
+![Flights by Class](visualizations/chart5.png)
+
+### 6. Flight Duration vs Ticket Price
+![Duration vs Price](visualizations/chart6.png)
+
 ## Author
 **Bharath Yadav Pogaku**
+## Project Visualizations
